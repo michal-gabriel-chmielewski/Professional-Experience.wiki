@@ -1,0 +1,66 @@
+*Professional Summary*
+ 
+I believe my experience of ownership over portfolio of application products and leading software teams corresponds well with job postings in domains of Technical Product Management and Software Engineering. Building and delivering technical road maps of ergonomic IT functionalities to their users, in spirit of transparent collaboration with IT and business stakeholders, is my professional goal. Customer centricity, optimization of SDLCs, PDLCs, growing maturity of agile teams, and people servant-leadership are the things that wind up my passion at work. The summary below is to expand on that.
+ 
+*Journey with Agile*
+ 
+Within 16 years of my professional experience, I evolved from customer facing roles such as Business Analyst and Project Manager, and then took up a job in GE as a DevOps manager. Proceeding onwards I entered a Technical Product Management competency path, hosting roles that gradually expanded in responsibility, partnering with management, stakeholders and application users to strategize and deliver functionality requests within portfolios of GE products. Since 5 years, I am a leader and a manager of IT managers and teams.
+ 
+I do like to think that my experience with leading agile teams and optimizing their processes is somewhat specific and interesting. Here are a couple thoughts on it:
+ 
+During beginnings of my IT career experience, as Business Analyst and BI PM, I witnessed attempts of forming some chosen elements of events and ceremonies inspired with Agile frameworks, but still favoring the waterfall-phased development road maps.
+ 
+Then came the time of me managing of the teams of 40+ contractors working in a Scrum-resembling process (we called it a spaghetti process because every development team member was a process link and a private executor of requests to any business representative). That was the time of my fascination and evangelization of Scrum in our organization, happening in parallel with a long-lasting history of strategizing towards a Technical Debt elimination in our product portfolio. My trainings, certifications, workshops where I learned and applied the lessons learnt. Then time of me using of the acquired toolkit and conducting a chain of Agile Transformation and Coaching sessions for all willing teams and employees onsite (these were called Agile Knock-out).
+ 
+It is widely known that GE was always big on Lean, and I also got deep into it and adopted useful elements of it through principles of Lean for IT. Especially tools enabling PDCA activities, self-measuring of development teams towards their Continuous Improvement, Problem Solving toolkit, DMS and Bowler constructions for C-level reviews. But most of all -the customer centricity (building team goals through OKRs and VOC). One of my first workouts as manager of teams, was when together with Deloitte I organized an Agile Maturity Assessment session of my teams, where with the use of process mapping and Value Stream Mapping we focused on eliminating waste elements of our process, designed our SDLC anew, and announced successful climbing onto a higher point of process local optimum by drastically shrinking our time to market, and introducing continuous deployments.
+ 
+Currently I must admit that I am at the point of a mellow state (and not as fierce as it used to be), where I trust the teams and their managers, that the goals I put in front of them are addressed with the most reasonable and most effective mix of available frameworks and tools. As long as we are nimble and ready to adopt to what our customers need. We're very flexible, but with strong reasoning behind the toolkit choices. We practice process scaling with multiple teams building the same products, we interlock and design process synchronization events for teams working on systems exchanging data and dependent on each other. We get inspired with practices from around, benchmark with external companies. We also mix agile software delivery with very cautious and restricted processes of GxP validated systems, environment synchronization and Release Management.
+ 
+*Product Management and Product Ownership*
+ 
+Between 2013 - 2015, the mentioned above experience of work in USA as a Data & Analytics Project Manager, gave me foundations of customer focus excellence. I was then accountable for creating new business opportunities and projects, performing product capability demos, software trainings, but most of all - requirement gathering (Direct Capture Objectives - DCO), product builds and their delivery with my team.
+ 
+My agile and product-oriented certifications between 2018 - 2020 (PSM, PSPO, CPM, Agile Coaching) solidified my empirical work experience and gave me a good ground on the road of shaping agile and product oriented culture in my organization. Aside of the regular Scrum and Scaled Scrum work, it also gave ground for spreading smart ways of work among global dev teams in my company through my Agile Knockout series, as well as Product Management focused interlock between IT and business departments.
+ 
+Between 2016 - 2021 on the Technical Product Management competency path in GE (individual contributing as staff, and then managerial), I was one of the main transformation drivers evolving teams and frameworks from Project and Waterfall oriented, into agile ones. Starting as a Product Owner of one critical application in Supply Chain domain, and in time growing to own a larger portfolio, I went through a path of Agile evangelization trying to squeeze the purity out of the Scrum Guide down to the development teams, and arrived at a mellow state of scaled and tailor suited framework that allows a certain optimum point of agility based on the circumstances of my technical and business domain environment.
+ 
+I will be extremely happy to talk about more details such as events and artefacts of my framework experience and preferences, requirement gathering process and tools (CA Agile - Rally, Aha! PPM, Miro, Planning Poker), stakeholder management and communication transparency, backlog management practices from ideation to shipping, effort assessment tools and practices, data driven product teams - self-measuring and continuous improvement (KPIs, DMS, VSM, Kaizen, Hoshin Kanri), risk management and problem solving, and a lot more in relation to my vision of effective Product Ownership.
+ 
+*Customer Centricity and Business Development*
+ 
+From the beginning of my professional career the positions I hosted were closely related and targeted at ensuring clients'/users' satisfaction. As the Business Intelligence Team Lead and Project Manager, I spent a few years travelling to customer companies such as Procter & Gamble, Bank of America, BP, General Mills in USA and India to launch new projects, to ensure business continuity, and to grow business based on new opportunities of engagement. For a 1,5 year together with my team we lived and worked in Minneapolis running Data & Analytics projects, performing Business Intelligence citizen development trainings, and establishing a local BI Centre of Excellence as an on-site vendor cell for General Mills Inc.
+ 
+In my current workplace, within the roles I performed and am performing now, the situation switched poles. I gained a broad experience collaborating with internal Vendor Management Office and external vendors (such as TCS, Tech Mahindra, Cap Gemini, Hays, Onwelo, Gen Pact, Pega Systems, etc.), hiring and forming teams of contractors, negotiating contracts, forming MSAs and SOWs, taking care of financials and administrative side of vendor engagements to happen and bring benefits to my teams and users. I am passionate about bringing in work synchronization between external and internal teams, and developed a cultural and professional framework to make sure that this happens. My curriculum mentions cultural training series that I brought to all of my team members and upstream management to make sure that cultural cohesion fuels optimal collaboration at work.
+ 
+The main priority I focus on and cascade to my teams - is the customer satisfaction. Through the lens of the user/customer, I centre our software development process frame and the requirement road map planning around predictability and clarity of value to be delivered. This means keeping maturity of teams at a point where it is transparent how fast can we produce quality increments, and being agile and able to change direction of work when it is required. Dense communication to the user groups, and hand-in-hand collaboration through frame of operating mechanisms is the key to that.
+ 
+*IT Operations*
+ 
+As a Software Engineering manager, together with the DevOps teams, I am responsible for the comprehensive reliability of the platform and products we deliver to the customers. This encompasses a range of typical IT Operations tasks and responsibilities, such as: 
+* Managing of software resources, networking and connectivity setups, as well as the apps that run on them. 
+* Ensuring the security, compliance and participation in various types of digital audits, like SOX, Security Risk and Compliance periodic reviews (SRC) of owned Configuration Items (CI) in ServiceNow CMDB, Enterprise Vulnerability Management (EVM), Security Tests - SAST/DAST/AVA/PET, Separation of Duties (SOD), Disaster Recovery (DR), etc. 
+* Monitoring of the performance and availability of our applications through various platform embedded, and also home-grown tools and processes. 
+* Supporting of users through ServiceNow and SaaS platform incidents and problem tickets.
+* Continuous Improvement of processes aiming at optimization of operational stability by following best practices, standards and frameworks for IT service management. This is drawn from and inspired by best practice methodologies such as ITIL, DevOps, Agile and Lean.
+ 
+*Leading Teams*
+ 
+The development teams I had a pleasure to lead were consciously shaped by me around a size that came from considering a couple of aspects. Not too big to lose control of, and not too small to be able to maintain cross-functionality and ability to produce shippable increments -these were always the simple baselines. At most, it was never more than 9-10 team members, which at the beginning of my experience with forming of teams, came from inspiration with Scrum principles, trainings, coaching and benchmarking with experience of others, but in time it quickly became clear that more cooks will not boil the same egg faster. I did, and still do run effective teams smaller than that maximum size.
+ 
+At the beginning of my career with the current employer I stepped into a role where I had to manage ~40 external contractors reporting to me directly without any mid managers. These people were divided among different time shifts, and closely related but separate product teams. But from a people leader perspective, to become more effective, I did introduce semi-official leads with whom I aligned more closely than with the rest of the team members, which served its purpose.
+ 
+Other important aspects driving my decisions about sizing the teams are for example: ensuring the intellectual property succession and not signing up for a bus-hit-factor risk, appropriate skillset ratio allowing the end-to-end SDLC to happen, or around-the-clock support.
+ 
+Most recently, I spend much time strategizing and designing recommendations for requests to ramp up the development pace of my portfolio flag products. This happens through lenses of accurate budget awareness, sourcing options at hand to enable the ramp up, and capability to provide an effective synchronization process for scaled teams that have to align on high complexity products.
+ 
+*Leading Leaders*
+ 
+On a daily basis I do my best to provide guidance and empower other leaders to achieve their goals. This means interaction with different kind of leaders.
+* Technical Leads -individual contributors (not people leaders) who are the technology experts and most experienced professionals in their domain who are the motors of continuous improvement and growth of their teams and colleagues. These are Software Architects, Technical Product Managers, Software Engineering Managers, Sr Developers. They also form skillset guilds exchanging experience among local teams from inside and outside of our portfolio, Vendor Management Office hired contractors.
+* People Leaders of my product portfolio teams -managers of teams that have their own organization of direct reports. Software Engineering Managers, Enterprise Architects, Operations Managers.
+* Through my Supply Chain Site Leader role and membership of the local Leadership Council, I also had a pleasure to be a leader for other local teams and their members who roll up to the global organization of my CIO. This was to ensure proper care of the teams with remote managers, the effective flow of company latest information, mentoring, career development coaching, open office hours, etc.
+ 
+I will be happy to elaborate on any of the above points during an interview session.
+ 
+Sincerely,
+_Michal Chmielewski_
